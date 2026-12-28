@@ -1,4 +1,10 @@
-**[Essayer les quatre projets](https://pliquartz.github.io/) · [Try all four projects](https://pliquartz.github.io/#en/poses)**
+**[Essayer les cinq projets](https://pliquartz.github.io/) · [Try all five projects](https://pliquartz.github.io/#en/boite)**
+
+## [Fond de boîte](https://github.com/PliQuartz/fond-de-boite) · [v1.0.0](https://github.com/PliQuartz/fond-de-boite/releases/tag/v1.0.0)
+
+[Finir une mosaïque](https://pliquartz.github.io/fond-de-boite/) · Dans **Exemples**, ouvrez **La tulipe** et passez le pot C de 8 à 9. Le rang 3 indique `AABBBAAA`. Le B réservé est compris dans les trois pièces rouges.
+
+[Plan a mosaic](https://pliquartz.github.io/#en/boite) · Two rows are already glued down. Can you finish the tulip with one more green tile? [English guide to the French controls](https://github.com/PliQuartz/fond-de-boite/blob/v1.0.0/README.md#finish-the-tulip)
 
 ## [Les 28 poses](https://github.com/PliQuartz/les-28-poses) · [v1.0.0](https://github.com/PliQuartz/les-28-poses/releases/tag/v1.0.0)
 
@@ -36,4 +42,4 @@ Pour ces essais, indiquez les valeurs attendues et obtenues. Gardez vos fichiers
 
 For these examples, give only the expected and observed results. Keep your files, dialogue and screenshots private.
 
-[Rattrape](https://github.com/PliQuartz/rattrape/issues) · [Raccord SRT](https://github.com/PliQuartz/raccord-srt/issues) · [Écho seul](https://github.com/PliQuartz/echo-seul/issues) · [Les 28 poses](https://github.com/PliQuartz/les-28-poses/issues)
+[Fond de boîte](https://github.com/PliQuartz/fond-de-boite/issues) · [Rattrape](https://github.com/PliQuartz/rattrape/issues) · [Raccord SRT](https://github.com/PliQuartz/raccord-srt/issues) · [Écho seul](https://github.com/PliQuartz/echo-seul/issues) · [Les 28 poses](https://github.com/PliQuartz/les-28-poses/issues)
