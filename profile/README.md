@@ -1,10 +1,18 @@
-**Trois essais dans le navigateur · Three things to try in your browser**
+**[Essayer les quatre projets](https://pliquartz.github.io/) · [Try all four projects](https://pliquartz.github.io/#en/poses)**
+
+## [Les 28 poses](https://github.com/PliQuartz/les-28-poses) · [v1.0.0](https://github.com/PliQuartz/les-28-poses/releases/tag/v1.0.0)
+
+[Parier à la pose 10](https://pliquartz.github.io/les-28-poses/#pose-10) · AB et BC mesurent 100. Garderont-ils la même longueur entre deux photos ? Votez, puis choisissez **Voir à mi-chemin**.
+
+[Make a prediction at frame 10](https://pliquartz.github.io/les-28-poses/#en-10) · AB and BC both measure 100. Will they stay equal? Vote, then select **See halfway**.
+
+[Deux A4 à imprimer · Paper challenge in French](https://pliquartz.github.io/les-28-poses/le-pari-des-deux-pointes.pdf)
 
 ## [Rattrape](https://github.com/PliQuartz/rattrape) · [v1.2.0](https://github.com/PliQuartz/rattrape/releases/tag/v1.2.0)
 
-[Recaler un atelier](https://pliquartz.github.io/rattrape/) · Dans **Dessin**, réglez **Reprise** à 09:15, puis à 09:16. Il manque alors une minute avant la visio de 09:30.
+[Recaler un atelier](https://pliquartz.github.io/rattrape/) · Dans **Dessin**, réglez **Reprise** à 09:15, puis à 09:16. Dans cet ordre, il manque alors une minute avant la visio de 09:30.
 
-[Adjust a workshop schedule](https://pliquartz.github.io/rattrape/#en) · In **Drawing**, set **Restart** to 09:15, then 09:16. Now you’re a minute short before the 09:30 call.
+[Adjust a workshop schedule](https://pliquartz.github.io/rattrape/#en) · In **Drawing**, set **Restart** to 09:15, then 09:16. In this order, you’re a minute short before the 09:30 call.
 
 ## [Raccord SRT](https://github.com/PliQuartz/raccord-srt) · [v1.0.0](https://github.com/PliQuartz/raccord-srt/releases/tag/v1.0.0)
 
@@ -24,8 +32,8 @@
 
 ## Signaler un écart · Report a mismatch
 
-Pour ces trois essais, indiquez les valeurs attendues et obtenues. Gardez vos fichiers, dialogues et captures privés.
+Pour ces essais, indiquez les valeurs attendues et obtenues. Gardez vos fichiers, dialogues et captures privés.
 
 For these examples, give only the expected and observed results. Keep your files, dialogue and screenshots private.
 
-[Rattrape](https://github.com/PliQuartz/rattrape/issues) · [Raccord SRT](https://github.com/PliQuartz/raccord-srt/issues) · [Écho seul](https://github.com/PliQuartz/echo-seul/issues)
+[Rattrape](https://github.com/PliQuartz/rattrape/issues) · [Raccord SRT](https://github.com/PliQuartz/raccord-srt/issues) · [Écho seul](https://github.com/PliQuartz/echo-seul/issues) · [Les 28 poses](https://github.com/PliQuartz/les-28-poses/issues)
