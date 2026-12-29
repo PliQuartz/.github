@@ -1,4 +1,4 @@
-[**Essayer les dix projets**](https://pliquartz.github.io/) · [**Try all ten projects**](https://pliquartz.github.io/#en/jeu)
+[**Essayer les douze projets**](https://pliquartz.github.io/) · [**Try all twelve projects**](https://pliquartz.github.io/#en/jeu)
 
 ## [Le piège du 50/50](https://github.com/PliQuartz/deux-questions) · [v1.0.0](https://github.com/PliQuartz/deux-questions/releases/tag/v1.0.0)
 
@@ -8,13 +8,17 @@
 
 ## Outils · Tools
 
+**[Sous le trait](https://github.com/PliQuartz/sous-le-trait) · [v1.0.0](https://github.com/PliQuartz/sous-le-trait/releases/tag/v1.0.0)**  
+[Relire un registre](https://pliquartz.github.io/sous-le-trait/) · Deux combinaisons donnent 448,5 mm. Relisez février pour les départager. Quels autres chiffres restent à vérifier ?  
+[Reconcile two copies](https://pliquartz.github.io/sous-le-trait/#en) · Check February on the original. June follows from the total. Only one row has actually been checked.
+
 **[Pochoir](https://github.com/PliQuartz/pochoir) · [v1.0.1](https://github.com/PliQuartz/pochoir/releases/tag/v1.0.1)**  
 [Tracer le phare](https://pliquartz.github.io/pochoir/#essai) · Comparez les hachures du faisceau avant et après la découpe SVG.  
 [Plot a lighthouse](https://pliquartz.github.io/pochoir/#en/essai) · Switch from Direct to Pochoir to clear the beam. No plotter needed.
 
-**[Fond de boîte](https://github.com/PliQuartz/fond-de-boite) · [v1.1.0](https://github.com/PliQuartz/fond-de-boite/releases/tag/v1.1.0)**  
-[Finir une mosaïque](https://pliquartz.github.io/fond-de-boite/) · Dans La tulipe, passez le stock C de 8 à 9. Quel rang poser ensuite ?  
-[Finish a mosaic](https://pliquartz.github.io/fond-de-boite/#en) · Two rows of the tulip are in place. Can you finish it with [one more green tile](https://github.com/PliQuartz/fond-de-boite/blob/v1.1.0/README.en.md#find-the-missing-tile)?
+**[Fond de boîte](https://github.com/PliQuartz/fond-de-boite) · [v1.2.0](https://github.com/PliQuartz/fond-de-boite/releases/tag/v1.2.0)**  
+[Terminer le hibou](https://pliquartz.github.io/fond-de-boite/#hibou) · 28 pièces pour 28 cases. Pourquoi deux yeux ambre bloquent-ils la pose ?  
+[Finish the owl](https://pliquartz.github.io/fond-de-boite/#en/hibou) · 28 tiles, 28 empty squares. Why can’t you give the owl two amber eyes?
 
 **[Rattrape](https://github.com/PliQuartz/rattrape) · [v1.2.1](https://github.com/PliQuartz/rattrape/releases/tag/v1.2.1)**  
 [Recaler un atelier](https://pliquartz.github.io/rattrape/) · Dans Dessin, essayez de reprendre à 09:15, puis à 09:16 en gardant la visio à 09:30.  
@@ -25,6 +29,10 @@
 [Compare subtitle files](https://github.com/PliQuartz/raccord-srt/blob/v1.1.0/README.md) · In the French sample report, follow the bell from cue 4 to cue 5. Its timing stays the same.
 
 ## Expériences · Experiments
+
+**[Une place de plus](https://github.com/PliQuartz/une-place-de-plus) · [v1.0.0](https://github.com/PliQuartz/une-place-de-plus/releases/tag/v1.0.0)**  
+[Composer un titre](https://pliquartz.github.io/une-place-de-plus/) · « Chaque lapin devient roi » tient sur trois lignes. Élargissez la colonne d’une place et suivez le premier trait.  
+[One character wider](https://pliquartz.github.io/une-place-de-plus/#en) · Where does the fourth line come from? Remove just one break mark and set the headline again.
 
 **[L’aire en commun](https://github.com/PliQuartz/aire-en-commun) · [v1.0.0](https://github.com/PliQuartz/aire-en-commun/releases/tag/v1.0.0)**  
 [Déplacer quatre grilles](https://pliquartz.github.io/aire-en-commun/) · À qui profite la moyenne ? Essayez K puis Q, ou faites le [défi sur papier](https://pliquartz.github.io/aire-en-commun/defi.html).  
@@ -52,4 +60,4 @@ Dans **Issues** sur le dépôt concerné, indiquez l’exemple, la commande, le 
 
 Open an **Issue** on the project repository. Tell us which public example you used, what you tried, what you expected and what happened. Keep private data out of reports.
 
-[Jeu](https://github.com/PliQuartz/deux-questions/issues) · [Pochoir](https://github.com/PliQuartz/pochoir/issues) · [Fond de boîte](https://github.com/PliQuartz/fond-de-boite/issues) · [Rattrape](https://github.com/PliQuartz/rattrape/issues) · [Raccord SRT](https://github.com/PliQuartz/raccord-srt/issues) · [Aire](https://github.com/PliQuartz/aire-en-commun/issues) · [Rythme](https://github.com/PliQuartz/la-quatrieme-frappe/issues) · [YAML et PNG](https://github.com/PliQuartz/deux-lectures/issues) · [Les 28 poses](https://github.com/PliQuartz/les-28-poses/issues) · [Écho seul](https://github.com/PliQuartz/echo-seul/issues)
+[Registre](https://github.com/PliQuartz/sous-le-trait/issues) · [Titre](https://github.com/PliQuartz/une-place-de-plus/issues) · [Jeu](https://github.com/PliQuartz/deux-questions/issues) · [Pochoir](https://github.com/PliQuartz/pochoir/issues) · [Fond de boîte](https://github.com/PliQuartz/fond-de-boite/issues) · [Rattrape](https://github.com/PliQuartz/rattrape/issues) · [Raccord SRT](https://github.com/PliQuartz/raccord-srt/issues) · [Aire](https://github.com/PliQuartz/aire-en-commun/issues) · [Rythme](https://github.com/PliQuartz/la-quatrieme-frappe/issues) · [YAML et PNG](https://github.com/PliQuartz/deux-lectures/issues) · [Les 28 poses](https://github.com/PliQuartz/les-28-poses/issues) · [Écho seul](https://github.com/PliQuartz/echo-seul/issues)
