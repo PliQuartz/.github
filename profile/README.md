@@ -1,51 +1,55 @@
-**[Essayer les six projets](https://pliquartz.github.io/) · [Try all six projects](https://pliquartz.github.io/#en/pochoir)**
+[**Essayer les dix projets**](https://pliquartz.github.io/) · [**Try all ten projects**](https://pliquartz.github.io/#en/jeu)
 
-## [Pochoir](https://github.com/PliQuartz/pochoir) · [v1.0.1](https://github.com/PliQuartz/pochoir/releases/tag/v1.0.1)
+## [Le piège du 50/50](https://github.com/PliQuartz/deux-questions) · [v1.0.0](https://github.com/PliQuartz/deux-questions/releases/tag/v1.0.0)
 
-[Comparer les tracés du phare](https://pliquartz.github.io/pochoir/#essai) · Choisissez **Direct**, puis **Pochoir**. Les hachures disparaissent du faisceau. Vous pouvez comparer ces deux exports enregistrés sans traceur ni Python.
+[Une île, deux questions](https://pliquartz.github.io/deux-questions/) · L’autre joueur cache une carte. Pour savoir si les deux ports sont reliés par la terre, vous pouvez demander deux fois « eau ou terre ? ». En **B4**, trois cartes répondent eau et trois répondent terre. Est-ce un bon départ ?
 
-[Compare the lighthouse plots](https://pliquartz.github.io/pochoir/#en/essai) · Select **Direct**, then **Pochoir**. The hatch lines disappear from the beam. View both saved exports without a plotter or Python.
+[One island, two questions](https://pliquartz.github.io/deux-questions/#en) · The other player hides a map. You get two chances to ask “water or land?” to find out if you can walk between the ports. At **B4**, three maps show water and three show land. Is that a good start?
 
-## [Fond de boîte](https://github.com/PliQuartz/fond-de-boite) · [v1.1.0](https://github.com/PliQuartz/fond-de-boite/releases/tag/v1.1.0)
+## Outils · Tools
 
-[Finir une mosaïque](https://pliquartz.github.io/fond-de-boite/) · Dans **Exemples**, ouvrez **La tulipe** et passez le pot C de 8 à 9. Le rang 3 indique `AABBBAAA`. Le B réservé est compris dans les trois pièces rouges.
+**[Pochoir](https://github.com/PliQuartz/pochoir) · [v1.0.1](https://github.com/PliQuartz/pochoir/releases/tag/v1.0.1)**  
+[Tracer le phare](https://pliquartz.github.io/pochoir/#essai) · Comparez les hachures du faisceau avant et après la découpe SVG.  
+[Plot a lighthouse](https://pliquartz.github.io/pochoir/#en/essai) · Switch from Direct to Pochoir to clear the beam. No plotter needed.
 
-[Plan a mosaic](https://pliquartz.github.io/fond-de-boite/#en) · Two rows are already glued down. Can you finish the tulip with one more green tile? [Find the missing tile](https://github.com/PliQuartz/fond-de-boite/blob/v1.1.0/README.en.md#find-the-missing-tile)
+**[Fond de boîte](https://github.com/PliQuartz/fond-de-boite) · [v1.1.0](https://github.com/PliQuartz/fond-de-boite/releases/tag/v1.1.0)**  
+[Finir une mosaïque](https://pliquartz.github.io/fond-de-boite/) · Dans La tulipe, passez le stock C de 8 à 9. Quel rang poser ensuite ?  
+[Finish a mosaic](https://pliquartz.github.io/fond-de-boite/#en) · Two rows of the tulip are in place. Can you finish it with [one more green tile](https://github.com/PliQuartz/fond-de-boite/blob/v1.1.0/README.en.md#find-the-missing-tile)?
 
-## [Les 28 poses](https://github.com/PliQuartz/les-28-poses) · [v1.0.1](https://github.com/PliQuartz/les-28-poses/releases/tag/v1.0.1)
+**[Rattrape](https://github.com/PliQuartz/rattrape) · [v1.2.1](https://github.com/PliQuartz/rattrape/releases/tag/v1.2.1)**  
+[Recaler un atelier](https://pliquartz.github.io/rattrape/) · Dans Dessin, essayez de reprendre à 09:15, puis à 09:16 en gardant la visio à 09:30.  
+[Adjust a schedule](https://pliquartz.github.io/rattrape/#en) · In Drawing, try a 09:15 restart. Can you spare one more minute before the 09:30 call?
 
-[Parier à la pose 10](https://pliquartz.github.io/les-28-poses/#pose-10) · AB et BC mesurent 100. Garderont-ils la même longueur entre deux photos ? Votez, puis choisissez **Voir à mi-chemin**.
+**[Raccord SRT](https://github.com/PliQuartz/raccord-srt) · [v1.1.0](https://github.com/PliQuartz/raccord-srt/releases/tag/v1.1.0)**  
+[Suivre la cloche du pont](https://pliquartz.github.io/raccord-srt/pont.html#r4-avant) · Du sous-titre 4 au 5, la cloche change de numéro. Son horaire a-t-il bougé ?  
+[Compare subtitle files](https://github.com/PliQuartz/raccord-srt/blob/v1.1.0/README.md) · In the French sample report, follow the bell from cue 4 to cue 5. Its timing stays the same.
 
-[Make a prediction at frame 10](https://pliquartz.github.io/les-28-poses/#en-10) · AB and BC both measure 100. Will they stay equal? Vote, then select **See halfway**.
+## Expériences · Experiments
 
-[Deux A4 à imprimer · Paper challenge in French](https://pliquartz.github.io/les-28-poses/le-pari-des-deux-pointes.pdf)
+**[L’aire en commun](https://github.com/PliQuartz/aire-en-commun) · [v1.0.0](https://github.com/PliQuartz/aire-en-commun/releases/tag/v1.0.0)**  
+[Déplacer quatre grilles](https://pliquartz.github.io/aire-en-commun/) · À qui profite la moyenne ? Essayez K puis Q, ou faites le [défi sur papier](https://pliquartz.github.io/aire-en-commun/defi.html).  
+[Shift four grids](https://pliquartz.github.io/aire-en-commun/#en) · Does the average bring everyone closer to the true area? [A4 worksheet](https://pliquartz.github.io/aire-en-commun/challenge.html)
 
-## [Rattrape](https://github.com/PliQuartz/rattrape) · [v1.2.1](https://github.com/PliQuartz/rattrape/releases/tag/v1.2.1)
+**[La quatrième frappe](https://github.com/PliQuartz/la-quatrieme-frappe) · [v1.0.0](https://github.com/PliQuartz/la-quatrieme-frappe/releases/tag/v1.0.0)**  
+[Compter les frappes](https://pliquartz.github.io/la-quatrieme-frappe/) · Faites glisser un carton percé sur deux boucles de 24 pas. Ajoutez un trou, puis recomptez.  
+[Count the hits](https://pliquartz.github.io/la-quatrieme-frappe/#en) · Slide a stencil over two 24-step loops. Does adding a fourth hole break a tie?
 
-[Recaler un atelier](https://pliquartz.github.io/rattrape/) · Dans **Dessin**, réglez **Reprise** à 09:15, puis à 09:16. Il manque alors une minute avant la visio de 09:30. Revenez à 09:15 et enregistrez une copie.
+**[Deux lectures](https://github.com/PliQuartz/deux-lectures) · [v1.0.0](https://github.com/PliQuartz/deux-lectures/releases/tag/v1.0.0)**  
+[Quatre libellés YAML](https://pliquartz.github.io/deux-lectures/) · Gardez le même export et changez de lecteur. Puis comparez [deux gris sur 16 bits](https://pliquartz.github.io/deux-lectures/#png).  
+[Four YAML labels](https://pliquartz.github.io/deux-lectures/#en) · Keep the file and switch readers. Then check [two 16-bit PNGs](https://pliquartz.github.io/deux-lectures/#en-png) one gray level apart.
 
-[Adjust a workshop schedule](https://pliquartz.github.io/rattrape/#en) · In **Drawing**, set **Restart** to 09:15, then 09:16. You’re a minute short before the 09:30 call. Return to 09:15 and save a copy.
+**[Les 28 poses](https://github.com/PliQuartz/les-28-poses) · [v1.0.1](https://github.com/PliQuartz/les-28-poses/releases/tag/v1.0.1)**  
+[Parier à la pose 10](https://pliquartz.github.io/les-28-poses/#pose-10) · Deux côtés sont égaux sur chaque photo. Le restent-ils entre deux prises ? [Deux feuilles A4](https://pliquartz.github.io/les-28-poses/le-pari-des-deux-pointes.pdf)  
+[Make a prediction at frame 10](https://pliquartz.github.io/les-28-poses/#en-10) · Vote first, then check the side lengths halfway between frames.
 
-## [Raccord SRT](https://github.com/PliQuartz/raccord-srt) · [v1.1.0](https://github.com/PliQuartz/raccord-srt/releases/tag/v1.1.0)
-
-[Suivre la cloche du pont](https://pliquartz.github.io/raccord-srt/pont.html#r4-avant) · Sous **N° 4 · Avant**, choisissez **Voir le n° 5 (après)**. La cloche garde le même horaire, de **8,000 à 9,400 s**. Au n° 4, le panneau finit **600 ms** plus tard.
-
-[Follow the bell caption](https://pliquartz.github.io/raccord-srt/pont.html#r4-avant) · In the French report, under **N° 4 · Avant**, select **Voir le n° 5 (après)**. The bell caption stays at **8.000–9.400 s**. At cue 4, the sign ends **600 ms** later.
-
-[Comparer ses fichiers · Compare local files](https://github.com/PliQuartz/raccord-srt/blob/v1.1.0/README.md)
-
-## [Écho seul](https://github.com/PliQuartz/echo-seul) · [v1.1.0](https://github.com/PliQuartz/echo-seul/releases/tag/v1.1.0)
-
-[Retrouver la source d’une onde](https://pliquartz.github.io/echo-seul/#blind) · À **(13, 51)**, choisissez **Rejouer avec les disques**, puis **Vide**. L’erreur passe de 7,6 cases à 1.
-
-[Locate a wave source](https://pliquartz.github.io/echo-seul/#en-blind) · Keep **(13, 51)**. Select **Replay with discs**, then **Empty**. The peak misses the source by 7.6 cells with discs and by just 1 in the empty tank.
-
-[Protocole](https://github.com/PliQuartz/echo-seul/blob/v1.1.0/PROTOCOLE.md) · [Methods and data](https://github.com/PliQuartz/echo-seul/blob/v1.1.0/RESEARCH.md)
+**[Écho seul](https://github.com/PliQuartz/echo-seul) · [v1.1.0](https://github.com/PliQuartz/echo-seul/releases/tag/v1.1.0)**  
+[Retrouver une source](https://pliquartz.github.io/echo-seul/#blind) · Gardez (13, 51) et comparez la cuve vide à la cuve avec disques. [Protocole](https://github.com/PliQuartz/echo-seul/blob/v1.1.0/PROTOCOLE.md)  
+[Locate a wave source](https://pliquartz.github.io/echo-seul/#en-blind) · Keep (13, 51) and compare the two tanks. [Methods and data](https://github.com/PliQuartz/echo-seul/blob/v1.1.0/RESEARCH.md)
 
 ## Signaler un écart · Report a mismatch
 
-Indiquez le projet, la commande, le résultat attendu et celui obtenu sur l’exemple public. Gardez vos propres fichiers, captures et dialogues privés.
+Dans **Issues** sur le dépôt concerné, indiquez l’exemple, la commande, le résultat attendu et celui obtenu. Gardez vos propres fichiers, captures et dialogues privés.
 
-Use the public example. Tell us which control you used, what you expected and what happened. Keep your files, screenshots and dialogue private.
+Open an **Issue** on the project repository. Tell us which public example you used, what you tried, what you expected and what happened. Keep private data out of reports.
 
-[Pochoir](https://github.com/PliQuartz/pochoir/issues) · [Fond de boîte](https://github.com/PliQuartz/fond-de-boite/issues) · [Les 28 poses](https://github.com/PliQuartz/les-28-poses/issues) · [Rattrape](https://github.com/PliQuartz/rattrape/issues) · [Raccord SRT](https://github.com/PliQuartz/raccord-srt/issues) · [Écho seul](https://github.com/PliQuartz/echo-seul/issues)
+[Jeu](https://github.com/PliQuartz/deux-questions/issues) · [Pochoir](https://github.com/PliQuartz/pochoir/issues) · [Fond de boîte](https://github.com/PliQuartz/fond-de-boite/issues) · [Rattrape](https://github.com/PliQuartz/rattrape/issues) · [Raccord SRT](https://github.com/PliQuartz/raccord-srt/issues) · [Aire](https://github.com/PliQuartz/aire-en-commun/issues) · [Rythme](https://github.com/PliQuartz/la-quatrieme-frappe/issues) · [YAML et PNG](https://github.com/PliQuartz/deux-lectures/issues) · [Les 28 poses](https://github.com/PliQuartz/les-28-poses/issues) · [Écho seul](https://github.com/PliQuartz/echo-seul/issues)
